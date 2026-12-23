@@ -29,7 +29,7 @@
     "lgtv2": "^1.6.3",
     "node-fauxmo": "0.0.7",
     "node-wol": "^0.1.1",
-    "npm-check-updates": "^17.1.14",
+    "npm-check-updates": "^23.1.0",
     "websocket": "^1.0.30"
   }
 }
